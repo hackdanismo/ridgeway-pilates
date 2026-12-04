@@ -1,0 +1,33 @@
+{
+  "movement.jpg": {
+    "source": "https://www.pexels.com/photo/4056535/",
+    "temporary": false
+  },
+  "coffee.jpg": {
+    "source": "https://www.pexels.com/photo/302899/",
+    "temporary": false
+  },
+  "flowers.jpg": {
+    "source": "https://www.pexels.com/photo/931177/",
+    "temporary": false
+  },
+  "julia-profile-temporary.jpg": {
+    "source": "https://www.pexels.com/photo/774909/",
+    "temporary": true
+  },
+  "private-sessions.jpg": {
+    "source": "https://www.pexels.com/photo/3822864/",
+    "temporary": false
+  },
+  "wellbeing.jpg": {
+    "source": "https://www.pexels.com/photo/3822622/",
+    "temporary": false
+  },
+  "group-classes.jpg": {
+    "source": "https://www.pexels.com/photo/4056723/",
+    "temporary": false
+  },
+  "countryside.jpg": {
+    "source": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e"
+  }
+}
