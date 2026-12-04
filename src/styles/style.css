@@ -1444,7 +1444,7 @@
 @media print { .section-reveal { opacity: 1; transform: none; } }
 
 @keyframes menu-enter { from { transform: translateX(-100%); } to { transform: translateX(0); } }
-@keyframes menu-exit { from { transform: translateX(0); } to { transform: translateX(100%); } }
+@keyframes menu-exit { from { transform: translateX(0); } to { transform: translateX(-100%); } }
 @media (prefers-reduced-motion: reduce) {
     .site-nav.is-open .site-nav__links, .site-nav.is-closing .site-nav__links { animation: none; }
 }
