@@ -1,26 +1,25 @@
+(() => {
+  const triggers = document.querySelectorAll('.faq-trigger');
 
-  document.querySelectorAll('.faq-trigger').forEach((trigger) => {
+  function setExpanded(trigger, expanded) {
+    const item = trigger.closest('.faq-item');
+    const content = item.querySelector('.faq-content');
+    const icon = item.querySelector('.faq-icon');
+
+    trigger.setAttribute('aria-expanded', String(expanded));
+    content.style.maxHeight = expanded ? content.scrollHeight + 'px' : '0px';
+    content.classList.toggle('opacity-100', expanded);
+    content.classList.toggle('opacity-0', !expanded);
+    icon.classList.toggle('rotate-180', expanded);
+  }
+
+  triggers.forEach((trigger) => {
     trigger.addEventListener('click', () => {
-      const item = trigger.closest('.faq-item');
-      const content = item.querySelector('.faq-content');
-      const icon = item.querySelector('.faq-icon');
-      const isOpen = trigger.getAttribute('aria-expanded') === 'true';
-
-      trigger.setAttribute('aria-expanded', String(!isOpen));
-
-      if (isOpen) {
-        content.style.maxHeight = '0px';
-        content.classList.remove('opacity-100');
-        content.classList.add('opacity-0');
-        icon.classList.remove('rotate-180');
-      } else {
-        content.style.maxHeight = content.scrollHeight + 'px';
-        content.classList.remove('opacity-0');
-        content.classList.add('opacity-100');
-        icon.classList.add('rotate-180');
-      }
+      const shouldOpen = trigger.getAttribute('aria-expanded') !== 'true';
+      triggers.forEach((other) => setExpanded(other, other === trigger && shouldOpen));
     });
   });
+})();
 
 // Initialise pricing tabs when the pricing section is inserted.
 
