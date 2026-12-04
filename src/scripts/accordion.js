@@ -21,3 +21,61 @@
       }
     });
   });
+
+// Initialise pricing tabs when the pricing section is inserted.
+
+        const pricingTabs = document.querySelectorAll('[data-pricing-tab]');
+        const pricingPanels = document.querySelectorAll('[data-pricing-panel]');
+
+        pricingTabs.forEach((tab) => {
+            tab.addEventListener('click', () => {
+
+                const selectedPanel = tab.dataset.pricingTab;
+
+                /*
+                 * Reset all tabs.
+                 */
+                pricingTabs.forEach((item) => {
+                    item.setAttribute('aria-selected', 'false');
+
+                    item.classList.remove(
+                        'bg-ridgeway-plum',
+                        'text-white'
+                    );
+
+                    item.classList.add(
+                        'text-ridgeway-aubergine'
+                    );
+                });
+
+                /*
+                 * Activate selected tab.
+                 */
+                tab.setAttribute('aria-selected', 'true');
+
+                tab.classList.remove(
+                    'text-ridgeway-aubergine'
+                );
+
+                tab.classList.add(
+                    'bg-ridgeway-plum',
+                    'text-white'
+                );
+
+                /*
+                 * Change visible panel.
+                 */
+                pricingPanels.forEach((panel) => {
+
+                    if (
+                        panel.dataset.pricingPanel === selectedPanel
+                    ) {
+                        panel.classList.remove('hidden');
+                    } else {
+                        panel.classList.add('hidden');
+                    }
+
+                });
+
+            });
+        });
