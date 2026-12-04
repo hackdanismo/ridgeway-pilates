@@ -253,187 +253,53 @@
 <!-- / Meet Julia -->
 
     <!-- Footer -->
-    <footer class="bg-ridgeway-aubergine text-ridgeway-cream">
-        <div class="container py-12">
-
-            <!-- Top footer -->
-            <div
-                class="
-                    grid
-                    gap-10
-                    md:grid-cols-2
-                    lg:grid-cols-[1.3fr_1.6fr_1.4fr_.7fr_1.3fr]
-                    lg:items-center
-                "
-            >
-
-                <!-- Brand -->
+    <footer id="contact" class="site-footer" aria-labelledby="footer-heading">
+        <div class="container">
+            <div class="site-footer__invitation">
                 <div>
-                    <img loading="lazy" decoding="async"
-                        src="dist/images/ridgeway-logo.svg"
-                        alt="Ridgeway Pilates"
-                        class="h-auto w-44"
-                    >
+                    <p class="site-footer__eyebrow">A little time for you</p>
+                    <h2 id="footer-heading">Your next chapter.<br><em>A little stronger.</em></h2>
+                    <p>A welcoming space to move, breathe and feel good.<br>Find your place on the mat in East Hendred.</p>
+                    <a class="site-footer__button" href="#classes">Find your class <span aria-hidden="true">↗</span></a>
                 </div>
-
-
-                <!-- Contact -->
-                <div class="flex flex-col gap-3 text-sm">
-
-                    <p class="flex items-center gap-3">
-                        <img loading="lazy" decoding="async"
-                            src="dist/images/location-pin-icon.svg"
-                            width="22"
-                            height="22"
-                            alt=""
-                        >
-                        East Hendred, Wantage, Oxfordshire
-                    </p>
-
-                    <a
-                        href="mailto:hello@ridgewaypilates.co.uk"
-                        class="
-                            flex
-                            items-center
-                            gap-3
-                            transition
-                            hover:text-white
-                        "
-                    >
-                        <img loading="lazy" decoding="async"
-                            src="dist/images/mail-icon.svg"
-                            width="22"
-                            height="22"
-                            alt=""
-                        >
-
-                        hello@ridgewaypilates.co.uk
-                    </a>
-
+                <div class="site-footer__landscape" aria-hidden="true">
+                    <svg viewBox="0 0 480 480" fill="none">
+                        <circle cx="240" cy="240" r="222" stroke="currentColor" stroke-opacity=".25"/>
+                        <circle cx="240" cy="240" r="190" stroke="currentColor" stroke-opacity=".25"/>
+                        <defs><clipPath id="footer-landscape"><rect x="65" y="65" width="350" height="350" rx="175"/></clipPath></defs>
+                        <g clip-path="url(#footer-landscape)">
+                            <path fill="#72285e" d="M65 65h350v350H65z"/>
+                            <circle cx="280" cy="200" r="76" fill="#f3b18c"/>
+                            <path d="M30 310Q160 180 300 290T480 280V480H30" fill="#d86b76"/>
+                            <path d="M20 350Q190 240 460 340V480H20" fill="#b74e79"/>
+                            <path d="M20 410Q230 280 470 390V480H20" fill="#3d1e3f"/>
+                            <path d="M265 300Q370 330 260 380T230 460" stroke="#f3b18c" stroke-width="3"/>
+                        </g>
+                    </svg>
+                    <span>Move gently. Grow stronger.</span>
                 </div>
-
-
-                <!-- Footer navigation -->
-                <nav
-                    aria-label="Footer navigation"
-                    class="
-                        grid
-                        grid-cols-2
-                        gap-8
-                        lg:border-l
-                        lg:border-white/30
-                        lg:pl-8
-                    "
-                >
-
-                    <div class="flex flex-col gap-3 text-sm">
-                        <a href="#home" class="hover:text-white">Home</a>
-                        <a href="#about" class="hover:text-white">About</a>
-                        <a href="#classes" class="hover:text-white">Classes</a>
-                    </div>
-
-                    <div class="flex flex-col gap-3 text-sm">
-                        <a href="#pricing" class="hover:text-white">Pricing</a>
-                        <a href="#faq" class="hover:text-white">FAQ</a>
-                        <a href="#contact" class="hover:text-white">Contact</a>
-                    </div>
-
+            </div>
+            <div class="site-footer__details">
+                <div class="site-footer__brand-block">
+                    <a class="site-footer__brand" href="#home">Ridgeway <span>Pilates</span></a>
+                    <p>Movement for a brighter tomorrow.</p>
+                </div>
+                <div class="site-footer__contact">
+                    <h3>Say hello</h3>
+                    <a href="mailto:hello@ridgewaypilates.co.uk">hello@ridgewaypilates.co.uk <span aria-hidden="true">↗</span></a>
+                    <p>East Hendred, Wantage, Oxfordshire</p>
+                    <a class="site-footer__social" href="https://www.instagram.com/ridgewaypilates/" target="_blank" rel="noopener noreferrer"><img src="dist/images/instagram-icon.svg" width="20" height="20" alt="" loading="lazy">Follow along on Instagram <span aria-hidden="true">↗</span></a>
+                </div>
+                <nav class="site-footer__nav" aria-label="Footer navigation">
+                    <h3>Find your way</h3>
+                    <div><a href="#about">Meet Julia</a><a href="#classes">Classes</a><a href="#pricing">Pricing</a><a href="#faq">FAQs</a></div>
                 </nav>
-
-
-                <!-- Socials -->
-                <div class="flex items-center gap-4">
-
-                    <a
-                        href="https://www.instagram.com/ridgewaypilates/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label="Ridgeway Pilates on Instagram"
-                        class="transition hover:opacity-75"
-                    >
-                        <img loading="lazy" decoding="async"
-                            src="dist/images/instagram-icon.svg"
-                            width="26"
-                            height="26"
-                            alt=""
-                        >
-                    </a>
-
-                    <a
-                        href="#"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        aria-label="Ridgeway Pilates on Facebook"
-                        class="transition hover:opacity-75"
-                    >
-                        <img loading="lazy" decoding="async"
-                            src="dist/images/facebook-icon.svg"
-                            width="24"
-                            height="24"
-                            alt=""
-                        >
-                    </a>
-
-                </div>
-
-
-                <!-- Tagline -->
-                <div class="flex flex-col text-lg italic leading-tight">
-                    <span>Movement</span>
-                    <span>for a brighter tomorrow</span>
-                </div>
-
             </div>
-
-
-            <!-- Bottom footer -->
-            <div
-                class="
-                    mt-10
-                    flex
-                    flex-col
-                    gap-4
-                    border-t
-                    border-white/20
-                    pt-6
-                    text-sm
-                    md:flex-row
-                    md:items-center
-                    md:justify-between
-                "
-            >
-
-                <span>
-                    &copy; 2026 Ridgeway Pilates. All rights reserved.
-                </span>
-
-                <div class="flex flex-wrap items-center gap-4">
-
-                    <a href="#" class="hover:text-white">
-                        Privacy Policy
-                    </a>
-
-                    <span class="opacity-40">|</span>
-
-                    <a href="#" class="hover:text-white">
-                        Terms
-                    </a>
-
-                    <span class="opacity-40">|</span>
-
-                    <a
-                        href="https://danjacksonweb.com/"
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        class="hover:text-white"
-                    >
-                        Website by Dan Jackson
-                    </a>
-
-                </div>
-
+            <div class="site-footer__bottom">
+                <span>&copy; 2026 Ridgeway Pilates. All rights reserved.</span>
+                <a href="https://danjacksonweb.com/" target="_blank" rel="noopener noreferrer">Website by Dan Jackson</a>
+                <a href="#home">Back to top ↑</a>
             </div>
-
         </div>
     </footer>
     <!-- / Footer -->
